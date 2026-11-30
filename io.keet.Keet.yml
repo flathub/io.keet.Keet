@@ -11,6 +11,8 @@ separate-locales: false
 finish-args:
   - --share=ipc
   - --share=network
+  - --allow=bluetooth
+  - --system-talk-name=org.bluez
   - --socket=wayland
   - --socket=fallback-x11
   - --socket=pulseaudio
