@@ -33,24 +33,24 @@ modules:
       - cp -r ./Keet-*/* /app/lib/${FLATPAK_ID}
     sources:
       - type: archive
-        url: https://static.keet.io/downloads/4.27.2/Keet-arm64-flatpak.tar.gz
+        url: https://static.keet.io/downloads/4.28.0/Keet-arm64-flatpak.tar.gz
         only-arches:
           - aarch64
         strip-components: 0
         sha512: 
-          c8ead1880343646489b97be27cc6f6773f843cbde55181b0fb3dd23971d9772b6bf7ca140a6748e53428b286400f460ceb110d91db002e14388fd653d5b3e30a
+          0e049687e606236ddb42fe07db66685a1733e2aa8544e6f50d8e51412870f797732a88fe9954ab638eda4ca9a842388feb1779e1a6549856db8c1394bed33ec4
         x-checker-data:
           type: html
           url: https://static.keet.io/downloads/latest/version
           version-pattern: ^\s*((?:\d+\.)+\d+)\s*$
           url-template: https://static.keet.io/downloads/$version/Keet-arm64-flatpak.tar.gz
       - type: archive
-        url: https://static.keet.io/downloads/4.27.2/Keet-x64-flatpak.tar.gz
+        url: https://static.keet.io/downloads/4.28.0/Keet-x64-flatpak.tar.gz
         only-arches:
           - x86_64
         strip-components: 0
         sha512: 
-          20089dd80be3fa5b0a4d44bbca50e34ffc7222a97988126850b17675fd4fd3880217ab018ec340e4e544f9ffaf74d0d6b4a3c9fd3d3c4cf62764aec20566c05f
+          0243a5a52f961c13ddc18edf3537507e7b3803ba6e3868b96bb8eaab359f38da9b6fb88c1f0b2afb8b16dfec06a298549738bf441731619dfa7c68f590a4edba
         x-checker-data:
           type: html
           url: https://static.keet.io/downloads/latest/version
